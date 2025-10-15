@@ -1,0 +1,41 @@
+.history-item {
+  list-style-type: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 20px;
+}
+
+.item-content-part {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+}
+
+.logo-url {
+  height: 20px;
+  margin-left: 20px;
+}
+
+.title {
+  font-size: 16px;
+  margin-left: 20px;
+}
+
+.domain-url {
+  color: #475569;
+  font-size: 14px;
+  margin-left: 8px;
+}
+
+.delete-btn {
+  background-color: transparent;
+  border: none;
+  justify-self: flex-end;
+  cursor: pointer;
+  outline: none;
+}
+
+.delete-icon {
+  height: 24px;
+}
